@@ -11,3 +11,5 @@ dist/
 .vscode/
 .openai
 .anthropic
+# reproducible artifacts (sync cleanup)
+.DS_Store
